@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WonderPark | Attraction Categories</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <h1>WonderPark Amusement Park</h1>
+      <p>Explore All Attraction Zones &amp; Structured XML Data</p>
+      <button id="themeToggle" class="btn-secondary">Toggle Dark Mode</button>
+    </div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="rides.html">Rides</a></li>
+        <li><a href="categories.html" class="active">Categories</a></li>
+        <li><a href="guidelines.html">Guidelines</a></li>
+        <li><a href="tickets.html">Ticket Calculator</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section>
+      <h2>Attraction Categories</h2>
+      <div class="card-grid">
+        <article class="card">
+          <h3>Thrill Zone</h3>
+          <ul>
+            <li>Thunder Coaster</li>
+            <li>Sky Drop Tower</li>
+            <li>Pendulum Swing</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>Family Zone</h3>
+          <ul>
+            <li>Giant Ferris Wheel</li>
+            <li>Bumper Cars Arena</li>
+            <li>4D Cinema Dome</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>Water World</h3>
+          <ul>
+            <li>Splash River Rapids</li>
+            <li>Wave Pool Beach</li>
+            <li>Rain Dance Plaza</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>Kids Kingdom</h3>
+          <ul>
+            <li>Mini Express Train</li>
+            <li>Magic Carousel</li>
+            <li>Soft Play Castle</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="info-box">
+      <h2>Park Attractions Directory (Loaded from XML)</h2>
+      <p>Click the button below to read and display structured attraction records from <code>park-data.xml</code> using JavaScript DOM parsing.</p>
+      <button id="loadXmlBtn" class="btn">Load XML Attraction Data</button>
+      <div id="xmlOutput" class="xml-output"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 WonderPark Amusement Park | Developed by Pranshu Amrawanshi (BTTC2601102), MITS Gwalior</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WonderPark | Ticket Calculator &amp; Booking</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <h1>WonderPark Amusement Park</h1>
+      <p>Ticket Prices, Calculator &amp; Booking Request Form</p>
+      <button id="themeToggle" class="btn-secondary">Toggle Dark Mode</button>
+    </div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="rides.html">Rides</a></li>
+        <li><a href="categories.html">Categories</a></li>
+        <li><a href="guidelines.html">Guidelines</a></li>
+        <li><a href="tickets.html" class="active">Ticket Calculator</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section>
+      <h2>Ticket Price List</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Ticket Type</th>
+            <th>Eligibility</th>
+            <th>Price (INR)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Adult Pass</td><td>Age 13 to 59 years</td><td>Rs. 800</td></tr>
+          <tr><td>Child Pass</td><td>Age 3 to 12 years</td><td>Rs. 500</td></tr>
+          <tr><td>Senior Pass</td><td>Age 60+ years</td><td>Rs. 600</td></tr>
+          <tr><td>Fast-Track Add-on</td><td>Skip queues (per person)</td><td>Rs. 300</td></tr>
+        </tbody>
+      </table>
+      <p class="muted-text">Note: 10% group discount applies automatically for 5 or more total tickets.</p>
+    </section>
+
+    <section class="info-box">
+      <h2>Ticket Calculator &amp; Booking Form</h2>
+      <form id="bookingForm" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="fullName">Full Name *</label>
+            <input type="text" id="fullName" placeholder="Enter your full name" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address *</label>
+            <input type="email" id="email" placeholder="name@example.com" required>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="phone">Phone Number (10 digits) *</label>
+            <input type="tel" id="phone" placeholder="9876543210" required>
+          </div>
+          <div class="form-group">
+            <label for="visitDate">Date of Visit *</label>
+            <input type="date" id="visitDate" required>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="adults">Adults (Rs. 800)</label>
+            <input type="number" id="adults" value="1" min="0" max="20">
+          </div>
+          <div class="form-group">
+            <label for="children">Children (Rs. 500)</label>
+            <input type="number" id="children" value="0" min="0" max="20">
+          </div>
+          <div class="form-group">
+            <label for="seniors">Seniors (Rs. 600)</label>
+            <input type="number" id="seniors" value="0" min="0" max="20">
+          </div>
+        </div>
+
+        <div class="checkbox-group">
+          <input type="checkbox" id="fastPass">
+          <label for="fastPass">Add Fast-Track Pass (Rs. 300 per visitor)</label>
+        </div>
+
+        <div class="cost-preview" id="liveCost">Estimated Total: Rs. 800</div>
+        <div id="formError" class="error-msg"></div>
+
+        <button type="submit" class="btn">Confirm Booking Summary</button>
+      </form>
+
+      <div id="bookingSummary" class="result-box"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 WonderPark Amusement Park | Developed by Pranshu Amrawanshi (BTTC2601102), MITS Gwalior</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

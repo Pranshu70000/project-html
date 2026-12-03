@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WonderPark | Visitor Guidelines</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <h1>WonderPark Amusement Park</h1>
+      <p>Visitor Safety Rules &amp; Height Eligibility Checker</p>
+      <button id="themeToggle" class="btn-secondary">Toggle Dark Mode</button>
+    </div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="rides.html">Rides</a></li>
+        <li><a href="categories.html">Categories</a></li>
+        <li><a href="guidelines.html" class="active">Guidelines</a></li>
+        <li><a href="tickets.html">Ticket Calculator</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="card-grid">
+      <article class="card">
+        <h2>General Park Rules</h2>
+        <ol>
+          <li>Always keep your entry wristband visible inside the park.</li>
+          <li>Follow all instructions given by ride operators.</li>
+          <li>Outside food, glass bottles, and sharp objects are not allowed.</li>
+          <li>Keep the park clean by using dustbins placed in every zone.</li>
+          <li>Children under 10 years must be accompanied by an adult.</li>
+        </ol>
+      </article>
+
+      <article class="card">
+        <h2>Ride Safety Guidelines</h2>
+        <ul>
+          <li>Fasten seatbelts and safety harnesses securely before every ride.</li>
+          <li>Remove loose items such as sunglasses, hats, and phones on thrill rides.</li>
+          <li>Visitors with heart conditions or severe back pain should avoid thrill rides.</li>
+          <li>Wait until the ride comes to a complete stop before exiting.</li>
+          <li>Report any discomfort immediately to the nearest staff member.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="info-box">
+      <h2>Interactive Height Eligibility Checker</h2>
+      <p>Enter a visitor's height in centimeters (cm) to see which ride zones they can safely enjoy:</p>
+      <div class="inline-form">
+        <label for="visitorHeight">Height (cm):</label>
+        <input type="number" id="visitorHeight" placeholder="e.g., 135" min="50" max="230">
+        <button id="checkHeightBtn" class="btn">Check Eligibility</button>
+      </div>
+      <div id="heightResult" class="result-box"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 WonderPark Amusement Park | Developed by Pranshu Amrawanshi (BTTC2601102), MITS Gwalior</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

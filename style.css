@@ -1,0 +1,285 @@
+/* WonderPark External Stylesheet using Flexbox */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  background-color: #f4f7fb;
+  color: #222222;
+}
+
+header {
+  background-color: #0b4f6c;
+  color: #ffffff;
+  text-align: center;
+}
+
+.header-inner {
+  padding: 20px 15px 12px;
+}
+
+.header-inner p {
+  margin: 5px 0 12px;
+  color: #d9eef7;
+}
+
+nav {
+  background-color: #08394f;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 10px;
+}
+
+.nav-links a {
+  color: #ffffff;
+  text-decoration: none;
+  padding: 8px 16px;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  background-color: #f59e0b;
+  color: #111111;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 25px auto;
+  padding: 0 16px;
+}
+
+section, aside {
+  margin-bottom: 28px;
+}
+
+h2 {
+  color: #0b4f6c;
+  margin-bottom: 12px;
+}
+
+.hero {
+  background-color: #e6f3f8;
+  border-left: 6px solid #0b4f6c;
+  padding: 24px;
+  border-radius: 8px;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 15px;
+}
+
+.status-badge {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 6px 12px;
+  background-color: #d1fae5;
+  color: #065f46;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+/* Flexbox Card Layout */
+.card-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.card {
+  flex: 1 1 260px;
+  background-color: #ffffff;
+  padding: 18px;
+  border: 1px solid #d8e2ec;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.06);
+}
+
+.card h3 {
+  color: #0b4f6c;
+  margin-bottom: 8px;
+}
+
+.card ul, .card ol, .info-box ul {
+  margin-left: 20px;
+}
+
+.info-box {
+  background-color: #ffffff;
+  padding: 20px;
+  border: 1px solid #d8e2ec;
+  border-radius: 8px;
+}
+
+/* Buttons */
+.btn, .btn-outline, .btn-secondary, .filter-btn {
+  display: inline-block;
+  padding: 9px 16px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  cursor: pointer;
+  border: none;
+}
+
+.btn {
+  background-color: #0b4f6c;
+  color: #ffffff;
+}
+
+.btn:hover {
+  background-color: #08394f;
+}
+
+.btn-outline {
+  border: 2px solid #0b4f6c;
+  color: #0b4f6c;
+  background-color: transparent;
+}
+
+.btn-secondary {
+  background-color: #f59e0b;
+  color: #111111;
+}
+
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.filter-btn {
+  background-color: #e2e8f0;
+  color: #1e293b;
+}
+
+.filter-btn.active {
+  background-color: #0b4f6c;
+  color: #ffffff;
+}
+
+/* Tables */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #ffffff;
+}
+
+th, td {
+  border: 1px solid #cbd5e1;
+  padding: 10px;
+  text-align: left;
+}
+
+th {
+  background-color: #0b4f6c;
+  color: #ffffff;
+}
+
+/* Forms */
+.form-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-bottom: 14px;
+}
+
+.form-group {
+  flex: 1 1 200px;
+  display: flex;
+  flex-direction: column;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+input[type="number"] {
+  padding: 8px 10px;
+  border: 1px solid #94a3b8;
+  border-radius: 4px;
+  margin-top: 4px;
+}
+
+.inline-form {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.checkbox-group {
+  margin-bottom: 14px;
+}
+
+.cost-preview {
+  font-size: 1.15rem;
+  font-weight: bold;
+  color: #0b4f6c;
+  margin-bottom: 10px;
+}
+
+.error-msg {
+  color: #b91c1c;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.result-box, .xml-output {
+  margin-top: 15px;
+}
+
+.muted-text {
+  color: #475569;
+  font-size: 0.92rem;
+  margin: 8px 0;
+}
+
+footer {
+  background-color: #08394f;
+  color: #ffffff;
+  text-align: center;
+  padding: 14px;
+  margin-top: 30px;
+  font-size: 0.9rem;
+}
+
+/* Dark Mode Class toggled by JavaScript */
+body.dark-mode {
+  background-color: #121826;
+  color: #e2e8f0;
+}
+
+body.dark-mode .card,
+body.dark-mode .info-box,
+body.dark-mode table {
+  background-color: #1e293b;
+  color: #e2e8f0;
+  border-color: #334155;
+}
+
+body.dark-mode .hero {
+  background-color: #1e293b;
+}
+
+body.dark-mode h2,
+body.dark-mode .card h3,
+body.dark-mode .cost-preview {
+  color: #38bdf8;
+}

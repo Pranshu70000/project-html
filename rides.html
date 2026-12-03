@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WonderPark | Rides Information</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <h1>WonderPark Amusement Park</h1>
+      <p>Rides Information &amp; Specifications</p>
+      <button id="themeToggle" class="btn-secondary">Toggle Dark Mode</button>
+    </div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="rides.html" class="active">Rides</a></li>
+        <li><a href="categories.html">Categories</a></li>
+        <li><a href="guidelines.html">Guidelines</a></li>
+        <li><a href="tickets.html">Ticket Calculator</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section>
+      <h2>Filter Our Rides</h2>
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">All Rides</button>
+        <button class="filter-btn" data-filter="thrill">Thrill</button>
+        <button class="filter-btn" data-filter="family">Family</button>
+        <button class="filter-btn" data-filter="kids">Kids</button>
+        <input type="text" id="rideSearch" placeholder="Search ride by name...">
+      </div>
+      <p id="rideCount" class="muted-text">Showing 6 rides</p>
+
+      <div class="card-grid" id="rideList">
+        <article class="card ride-card" data-category="thrill">
+          <h3>Thunder Coaster</h3>
+          <p><strong>Category:</strong> Thrill</p>
+          <p>High-speed steel roller coaster with twin loops and a 45-meter drop.</p>
+        </article>
+        <article class="card ride-card" data-category="thrill">
+          <h3>Sky Drop Tower</h3>
+          <p><strong>Category:</strong> Thrill</p>
+          <p>Vertical free-fall tower giving a panoramic view before a sudden drop.</p>
+        </article>
+        <article class="card ride-card" data-category="family">
+          <h3>Giant Ferris Wheel</h3>
+          <p><strong>Category:</strong> Family</p>
+          <p>Relaxing circular ride with enclosed cabins overlooking the entire park.</p>
+        </article>
+        <article class="card ride-card" data-category="family">
+          <h3>Splash River Rapids</h3>
+          <p><strong>Category:</strong> Family</p>
+          <p>Exciting raft journey through artificial rapids and waterfalls.</p>
+        </article>
+        <article class="card ride-card" data-category="kids">
+          <h3>Mini Express Train</h3>
+          <p><strong>Category:</strong> Kids</p>
+          <p>Colorful toy train ride touring around the Kids Kingdom gardens.</p>
+        </article>
+        <article class="card ride-card" data-category="kids">
+          <h3>Magic Carousel</h3>
+          <p><strong>Category:</strong> Kids</p>
+          <p>Classic musical merry-go-round with brightly painted horses.</p>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2>Ride Specifications Table</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Ride Name</th>
+            <th>Category</th>
+            <th>Min. Height</th>
+            <th>Duration</th>
+            <th>Thrill Level</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Thunder Coaster</td><td>Thrill</td><td>140 cm</td><td>3 mins</td><td>High</td></tr>
+          <tr><td>Sky Drop Tower</td><td>Thrill</td><td>135 cm</td><td>2 mins</td><td>High</td></tr>
+          <tr><td>Giant Ferris Wheel</td><td>Family</td><td>100 cm</td><td>8 mins</td><td>Low</td></tr>
+          <tr><td>Splash River Rapids</td><td>Family</td><td>115 cm</td><td>5 mins</td><td>Medium</td></tr>
+          <tr><td>Mini Express Train</td><td>Kids</td><td>85 cm</td><td>6 mins</td><td>Low</td></tr>
+          <tr><td>Magic Carousel</td><td>Kids</td><td>80 cm</td><td>4 mins</td><td>Low</td></tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 WonderPark Amusement Park | Developed by Pranshu Amrawanshi (BTTC2601102), MITS Gwalior</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

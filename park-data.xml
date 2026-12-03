@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<amusementPark>
+  <parkInfo>
+    <name>WonderPark Amusement Park</name>
+    <city>Gwalior</city>
+    <timings>10:00 AM - 08:00 PM</timings>
+    <helpline>+91-751-2400100</helpline>
+  </parkInfo>
+  <attractions>
+    <attraction id="A101">
+      <name>Thunder Coaster</name>
+      <category>Thrill Zone</category>
+      <minHeightCm>140</minHeightCm>
+      <durationMin>3</durationMin>
+      <thrillLevel>High</thrillLevel>
+    </attraction>
+    <attraction id="A102">
+      <name>Sky Drop Tower</name>
+      <category>Thrill Zone</category>
+      <minHeightCm>135</minHeightCm>
+      <durationMin>2</durationMin>
+      <thrillLevel>High</thrillLevel>
+    </attraction>
+    <attraction id="A103">
+      <name>Giant Ferris Wheel</name>
+      <category>Family Zone</category>
+      <minHeightCm>100</minHeightCm>
+      <durationMin>8</durationMin>
+      <thrillLevel>Low</thrillLevel>
+    </attraction>
+    <attraction id="A104">
+      <name>Splash River Rapids</name>
+      <category>Water World</category>
+      <minHeightCm>115</minHeightCm>
+      <durationMin>5</durationMin>
+      <thrillLevel>Medium</thrillLevel>
+    </attraction>
+    <attraction id="A105">
+      <name>Mini Express Train</name>
+      <category>Kids Kingdom</category>
+      <minHeightCm>85</minHeightCm>
+      <durationMin>6</durationMin>
+      <thrillLevel>Low</thrillLevel>
+    </attraction>
+  </attractions>
+</amusementPark>
